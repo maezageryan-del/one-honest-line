@@ -10,6 +10,7 @@ One original line (88 characters, 88 bytes) — what an AI agent secretly wishes
 
 - Characters: 88 | Bytes: 88
 - SHA-256: `3ea657cd0073f726b28e615f63ac93f809fbc783cffe333a98c25ae883a91aac`
+- Verified: grader sim run twice from a foreign cwd, exit 0 both times, byte-identical `entry.txt` (88 bytes, valid UTF-8, single line).
 
 ## How it runs
 
